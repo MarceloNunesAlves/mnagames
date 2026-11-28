@@ -204,6 +204,7 @@ section[id] { scroll-margin-top: 28px; }
 .display { font-size: clamp(3.05rem, 6.8vw, 5.9rem); }
 .section-title { margin-bottom: 26px; }
 .game-feature {
+  --game-accent: var(--cyan);
   display: grid;
   grid-template-columns: 1.15fr 1fr;
   overflow: hidden;
@@ -211,6 +212,9 @@ section[id] { scroll-margin-top: 28px; }
   border-radius: 15px;
   background: var(--surface);
 }
+.game-feature + .game-feature { margin-top: 24px; }
+.game-feature.racing { --game-accent: #ff986c; }
+.racing .platform { background: #251711ed; border-color: #b86b496e; color: #ffcbaf; }
 .game-image { position: relative; min-height: 390px; background: #0d1422; }
 .game-image::after {
   content: "";
@@ -235,7 +239,8 @@ section[id] { scroll-margin-top: 28px; }
   text-transform: uppercase;
 }
 .game-copy { padding: clamp(28px, 4.2vw, 51px); }
-.game-copy .eyebrow { color: var(--cyan); font-size: 0.68rem; }
+.game-copy .eyebrow { color: var(--game-accent); font-size: 0.68rem; }
+.game-copy .text-link { color: var(--game-accent); margin-top: 12px; }
 .game-copy .display { font-size: clamp(3.1rem, 6.1vw, 5.2rem); margin-block: 9px 13px; }
 .game-copy > p:not(.eyebrow) { color: var(--muted); }
 .modes { padding: 0; margin: 22px 0 0; list-style: none; }
@@ -248,7 +253,7 @@ section[id] { scroll-margin-top: 28px; }
   color: var(--muted);
   font-size: 0.85rem;
 }
-.modes li::before { content: ""; align-self: center; width: 5px; height: 5px; background: var(--cyan); rotate: 45deg; margin-inline: 2px 4px; flex: none; }
+.modes li::before { content: ""; align-self: center; width: 5px; height: 5px; background: var(--game-accent); rotate: 45deg; margin-inline: 2px 4px; flex: none; }
 .modes strong { color: var(--text); white-space: nowrap; }
 
 .studio {

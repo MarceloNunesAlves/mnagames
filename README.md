@@ -1,10 +1,10 @@
 # MNAGames
 
-A MNAGames é um estúdio independente de jogos fundado por Marcelo Nunes Alves. Seu primeiro projeto, **Fence Class**, é um jogo de esgrima em realidade virtual para Meta Quest 3 com aulas guiadas, treinamento livre e combate contra um adversário virtual.
+A MNAGames é um estúdio independente de jogos fundado por Marcelo Nunes Alves. Seu primeiro projeto, **Fence Class**, é um jogo de esgrima em realidade virtual para Meta Quest 3 com aulas guiadas, treinamento livre e combate contra um adversário virtual. Em **Cockpit GP**, o jogador pilota monopostos em 15 circuitos fictícios no Meta Quest 3 ou pelo navegador no computador.
 
 ## Site do estúdio
 
-A landing page apresenta o estúdio, o Fence Class, a Política de Privacidade e o canal de contato.
+A landing page apresenta o estúdio, seus jogos, a Política de Privacidade e o canal de contato.
 
 | Idioma | Landing page | Política de Privacidade |
 | --- | --- | --- |
