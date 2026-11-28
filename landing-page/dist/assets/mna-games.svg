@@ -1,0 +1,464 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    
+    <linearGradient id="grad-M" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000" />
+      <stop offset="48%" stop-color="#FF9100" />
+      <stop offset="100%" stop-color="#FF3D2E" />
+    </linearGradient>
+    <linearGradient id="grad-N" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FF6BB5" />
+      <stop offset="55%" stop-color="#FF1E7A" />
+      <stop offset="100%" stop-color="#C90058" />
+    </linearGradient>
+    <linearGradient id="grad-A" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#29F4FF" />
+      <stop offset="50%" stop-color="#00A6FF" />
+      <stop offset="100%" stop-color="#0055E6" />
+    </linearGradient>
+
+    
+    <linearGradient id="grad-G" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B8FF00" />
+      <stop offset="100%" stop-color="#45B600" />
+    </linearGradient>
+    <linearGradient id="grad-GA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#80FF00" />
+      <stop offset="100%" stop-color="#00C853" />
+    </linearGradient>
+    <linearGradient id="grad-GM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#00A8E8" />
+    </linearGradient>
+    <linearGradient id="grad-GE" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38D6FF" />
+      <stop offset="100%" stop-color="#0077CC" />
+    </linearGradient>
+    <linearGradient id="grad-GS" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00B4FF" />
+      <stop offset="100%" stop-color="#0044CC" />
+    </linearGradient>
+
+    
+    <linearGradient id="grad-pad" x1="0%" y1="20%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#FF8C00" />
+      <stop offset="38%" stop-color="#FFE600" />
+      <stop offset="68%" stop-color="#2EE6FF" />
+      <stop offset="100%" stop-color="#FF3B6B" />
+    </linearGradient>
+
+    
+    <linearGradient id="grad-star" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFF740" />
+      <stop offset="60%" stop-color="#FFC400" />
+      <stop offset="100%" stop-color="#FF8800" />
+    </linearGradient>
+
+    
+    <linearGradient id="grad-coin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF566" />
+      <stop offset="55%" stop-color="#FFC400" />
+      <stop offset="100%" stop-color="#FF8800" />
+    </linearGradient>
+
+    
+    
+    <path id="shape-M" d="
+      M 288 446
+      C 282 446, 278 441, 279 434
+      L 296 238
+      C 297 228, 304 222, 314 222
+      L 360 222
+      C 369 222, 375 227, 379 235
+      L 404 294
+      L 429 235
+      C 433 227, 439 222, 448 222
+      L 492 222
+      C 502 222, 509 228, 510 238
+      L 524 434
+      C 525 441, 520 446, 513 446
+      L 458 446
+      C 451 446, 447 441, 446 434
+      L 441 352
+      L 415 408
+      C 411 416, 397 416, 393 408
+      L 367 352
+      L 361 434
+      C 360 441, 356 446, 349 446
+      Z" />
+
+    
+    <path id="shape-N" d="
+      M 505 446
+      C 498 446, 494 441, 494 434
+      L 494 238
+      C 494 228, 501 222, 511 222
+      L 558 222
+      C 567 222, 573 227, 578 235
+      L 626 322
+      L 626 236
+      C 626 228, 632 222, 640 222
+      L 684 222
+      C 692 222, 698 228, 698 236
+      L 698 434
+      C 698 441, 692 446, 684 446
+      L 639 446
+      C 630 446, 624 441, 619 433
+      L 568 342
+      L 568 434
+      C 568 441, 562 446, 554 446
+      Z" />
+
+    
+    <path id="shape-A" fill-rule="evenodd" d="
+      M 674 446
+      C 666 446, 661 440, 664 432
+      L 732 235
+      C 736 226, 743 221, 753 221
+      L 815 221
+      C 825 221, 832 226, 836 235
+      L 906 432
+      C 909 440, 904 446, 896 446
+      L 836 446
+      C 828 446, 823 441, 820 434
+      L 812 409
+      L 756 409
+      L 748 434
+      C 745 441, 740 446, 732 446
+      Z
+      M 784 286
+      L 767 352
+      L 801 352
+      Z" />
+
+    
+    
+    <path id="shape-G" d="
+      M 426 510
+      C 420 492, 404 482, 384 482
+      C 350 482, 328 506, 328 540
+      C 328 575, 351 598, 387 598
+      C 416 598, 436 582, 438 552
+      L 438 534
+      L 386 534
+      L 386 556
+      L 406 556
+      C 404 567, 396 572, 386 572
+      C 369 572, 359 560, 359 540
+      C 359 520, 369 508, 385 508
+      C 394 508, 401 512, 405 519
+      Z" />
+
+    
+    <path id="shape-GA" fill-rule="evenodd" d="
+      M 438 594
+      L 474 484
+      C 476 479, 480 476, 486 476
+      L 512 476
+      C 518 476, 522 479, 524 484
+      L 560 594
+      L 528 594
+      L 522 574
+      L 476 574
+      L 470 594
+      Z
+      M 499 510
+      L 486 549
+      L 512 549
+      Z" />
+
+    
+    <path id="shape-GM" d="
+      M 564 594
+      L 570 484
+      C 571 479, 575 476, 580 476
+      L 604 476
+      C 609 476, 613 479, 615 484
+      L 631 524
+      L 647 484
+      C 649 479, 653 476, 658 476
+      L 682 476
+      C 687 476, 691 479, 692 484
+      L 698 594
+      L 668 594
+      L 665 534
+      L 642 582
+      C 638 589, 624 589, 620 582
+      L 597 534
+      L 594 594
+      Z" />
+
+    
+    <path id="shape-GE" d="
+      M 704 594
+      L 704 478
+      L 780 478
+      L 780 503
+      L 735 503
+      L 735 523
+      L 773 523
+      L 773 547
+      L 735 547
+      L 735 568
+      L 782 568
+      L 782 594
+      Z" />
+
+    
+    <path id="shape-GS" d="
+      M 862 504
+      C 854 486, 838 476, 816 476
+      C 790 476, 774 491, 774 512
+      C 774 532, 789 542, 814 548
+      C 829 552, 834 555, 834 562
+      C 834 569, 827 573, 816 573
+      C 804 573, 795 567, 791 557
+      L 768 571
+      C 776 590, 793 599, 817 599
+      C 846 599, 865 583, 865 560
+      C 865 538, 849 528, 823 522
+      C 809 518, 804 515, 804 509
+      C 804 503, 810 499, 819 499
+      C 829 499, 836 504, 840 513
+      Z" />
+
+    
+    <path id="shape-gamepad" d="
+      M -88 -26
+      C -96 -48, -56 -58, -26 -44
+      L 26 -44
+      C 56 -58, 96 -48, 88 -26
+      L 110 38
+      C 118 66, 86 80, 66 58
+      L 38 26
+      L -38 26
+      L -66 58
+      C -86 80, -118 66, -110 38
+      Z" />
+
+    
+    <polygon id="shape-star" points="0,-54 16,-19 54,-14 25,12 33,50 0,30 -33,50 -25,12 -54,-14 -16,-19" />
+  </defs>
+
+  
+  
+  
+  <g id="external-effects" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M 244 218 C 266 176, 304 156, 356 154" fill="none" stroke="#00B8FF" stroke-width="6" />
+    <path d="M 264 226 C 282 192, 314 176, 358 174" fill="none" stroke="#00E5FF" stroke-width="4.5" />
+
+    
+    <path d="M 218 424 C 224 494, 258 552, 326 588" fill="none" stroke="#FF4E2E" stroke-width="6.5" />
+    <path d="M 238 432 C 244 488, 272 536, 328 568" fill="none" stroke="#FF9800" stroke-width="4.5" />
+
+    
+    <path d="M 424 634 C 484 674, 578 656, 656 608" fill="none" stroke="#FF3B8D" stroke-width="7.5" />
+
+    
+    <line x1="904" y1="108" x2="928" y2="88" stroke="#00E5FF" stroke-width="6" />
+    <line x1="916" y1="130" x2="946" y2="122" stroke="#00B0FF" stroke-width="6" />
+    <line x1="914" y1="154" x2="938" y2="164" stroke="#00E5FF" stroke-width="5.5" />
+
+    
+    <line x1="958" y1="202" x2="964" y2="174" stroke="#FF9E00" stroke-width="6" />
+    <line x1="1006" y1="214" x2="1028" y2="192" stroke="#FFB300" stroke-width="6" />
+    <line x1="1024" y1="252" x2="1050" y2="248" stroke="#FF6D00" stroke-width="6" />
+    <line x1="1016" y1="296" x2="1040" y2="314" stroke="#FF9E00" stroke-width="6" />
+
+    
+    <line x1="886" y1="534" x2="916" y2="518" stroke="#FF6D00" stroke-width="6.5" />
+    <line x1="896" y1="560" x2="926" y2="562" stroke="#FFAB00" stroke-width="6.5" />
+    <line x1="880" y1="586" x2="902" y2="606" stroke="#00E5FF" stroke-width="6.5" />
+
+    
+    <line x1="278" y1="546" x2="306" y2="538" stroke="#FF8F00" stroke-width="6" />
+    <line x1="286" y1="572" x2="312" y2="564" stroke="#FF6D00" stroke-width="6" />
+    <line x1="302" y1="594" x2="316" y2="582" stroke="#00E5FF" stroke-width="5.5" />
+
+    
+    <circle cx="322" cy="144" r="10.5" fill="#FF4791" />
+    <circle cx="222" cy="322" r="15.5" fill="#00D4FF" />
+    <circle cx="226" cy="364" r="7" fill="#FF9100" />
+    <circle cx="228" cy="392" r="5" fill="#00E5FF" />
+    <circle cx="842" cy="78" r="5" fill="#00E5FF" />
+    <circle cx="882" cy="72" r="8" fill="#FF6D00" />
+    <circle cx="964" cy="392" r="11" fill="#FF4791" />
+    <circle cx="972" cy="426" r="7" fill="#00E5FF" />
+    <circle cx="942" cy="450" r="5" fill="#FF4791" />
+    <circle cx="642" cy="638" r="13" fill="#76FF03" />
+    <circle cx="684" cy="626" r="6.5" fill="#FF4791" />
+
+    
+    <path d="M 526 62 Q 529 80 544 83 Q 529 86 526 104 Q 523 86 508 83 Q 523 80 526 62 Z" fill="#FFD600" />
+    <path d="M 304 494 L 308 503 L 318 504 L 310 511 L 312 521 L 304 515 L 296 521 L 298 511 L 290 504 L 300 503 Z" fill="#00E5FF" />
+    <path d="M 946 534 L 950 543 L 960 544 L 952 551 L 954 561 L 946 555 L 938 561 L 940 551 L 932 544 L 942 543 Z" fill="#76FF03" />
+  </g>
+
+  
+  <g id="pixel-invader" transform="translate(352, 96) rotate(-10) scale(6.8)">
+    <path fill="#070E24" d="
+      M 1.6 -0.4 h 1.8 v 1 h 3.2 v -1 h 1.8 v 1 h 1 v 1 h 1 v 1 h 1 v 3.8 h -1.8 v -1 h -0.2 v 1 h -1 v 1 h -1.8 v 1 h -4.4 v -1 h -1.8 v -1 h -1 v -1 h -0.2 v 1 h -1.8 v -3.8 h 1 v -1 h 1 v -1 h 1 Z" />
+    <path fill="#80ED34" d="
+      M 2 0 h 1 v 1 h -1 z M 8 0 h 1 v 1 h -1 z
+      M 3 1 h 1 v 1 h -1 z M 7 1 h 1 v 1 h -1 z
+      M 2 2 h 7 v 1 h -7 z
+      M 1 3 h 2 v 1 h -2 z M 4 3 h 3 v 1 h -3 z M 8 3 h 2 v 1 h -2 z
+      M 0 4 h 11 v 1 h -11 z
+      M 0 5 h 1 v 2 h -1 z M 2 5 h 7 v 1 h -7 z M 10 5 h 1 v 2 h -1 z
+      M 2 6 h 1 v 1 h -1 z M 8 6 h 1 v 1 h -1 z
+      M 3 7 h 2 v 1 h -2 z M 6 7 h 2 v 1 h -2 z" />
+  </g>
+
+  
+  <g id="coin-3d" transform="translate(476, 124) rotate(-28)">
+    
+    <ellipse cx="7" cy="4" rx="28" ry="36" fill="#E65100" stroke="#070E24" stroke-width="4.5" />
+    
+    <ellipse cx="0" cy="0" rx="28" ry="36" fill="url(#grad-coin)" stroke="#070E24" stroke-width="4.5" />
+    
+    <ellipse cx="0" cy="0" rx="18" ry="25" fill="#FFF9C4" stroke="#E65100" stroke-width="2.5" />
+  </g>
+
+  
+  <g id="gem-diamond" transform="translate(862, 126) rotate(14)">
+    <polygon points="-32,-10 -15,-30 15,-30 32,-10 0,32" fill="#00B0FF" stroke="#070E24" stroke-width="5" stroke-linejoin="round" />
+    
+    <polygon points="-15,-30 15,-30 11,-10 -11,-10" fill="#B2EBF2" />
+    <polygon points="-32,-10 -15,-30 -11,-10" fill="#84FFFF" />
+    <polygon points="32,-10 15,-30 11,-10" fill="#80D8FF" />
+    <polygon points="-32,-10 -11,-10 0,32" fill="#00E5FF" />
+    <polygon points="-11,-10 11,-10 0,32" fill="#2979FF" />
+    <polygon points="32,-10 11,-10 0,32" fill="#AA00FF" />
+  </g>
+
+  
+  
+  
+  
+  <g id="sticker-white-outline" stroke="#FFFFFF" stroke-width="54" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <use href="#shape-M" />
+    <use href="#shape-N" />
+    <use href="#shape-A" />
+    <use href="#shape-G" />
+    <use href="#shape-GA" />
+    <use href="#shape-GM" />
+    <use href="#shape-GE" />
+    <use href="#shape-GS" />
+    <use href="#shape-gamepad" transform="translate(656, 148) rotate(16)" />
+    <use href="#shape-star" transform="translate(946, 272) rotate(14)" />
+  </g>
+
+  
+  <g id="sticker-dark-base" stroke="#070E24" stroke-width="26" stroke-linejoin="round" stroke-linecap="round" fill="#070E24">
+    <use href="#shape-M" />
+    <use href="#shape-N" />
+    <use href="#shape-A" />
+    <use href="#shape-G" />
+    <use href="#shape-GA" />
+    <use href="#shape-GM" />
+    <use href="#shape-GE" />
+    <use href="#shape-GS" />
+    <use href="#shape-gamepad" transform="translate(656, 148) rotate(16)" />
+    <use href="#shape-star" transform="translate(946, 272) rotate(14)" />
+  </g>
+
+  
+  
+  
+  
+  <g id="letter-M">
+    <use href="#shape-M" fill="url(#grad-M)" stroke="#070E24" stroke-width="8" stroke-linejoin="round" />
+    
+    <path d="M 303 236 L 358 236 L 352 246 L 311 246 L 295 432 L 287 432 Z" fill="#FFF9C4" opacity="0.65" />
+    <path d="M 436 236 L 490 236 L 485 246 L 442 246 Z" fill="#FFF9C4" opacity="0.65" />
+  </g>
+
+  
+  <g id="letter-N">
+    <use href="#shape-N" fill="url(#grad-N)" stroke="#070E24" stroke-width="9" stroke-linejoin="round" />
+    
+    <path d="M 505 234 L 556 234 L 552 244 L 513 244 L 513 434 L 504 434 Z" fill="#FFB2D9" opacity="0.55" />
+    <path d="M 636 234 L 684 234 L 680 244 L 644 244 L 644 335 L 636 322 Z" fill="#FFB2D9" opacity="0.55" />
+  </g>
+
+  
+  <g id="letter-A">
+    <use href="#shape-A" fill="url(#grad-A)" stroke="#070E24" stroke-width="9" stroke-linejoin="round" />
+    
+    <path d="M 744 234 L 814 234 L 810 244 L 749 244 L 684 434 L 675 434 Z" fill="#B2F7FF" opacity="0.6" />
+  </g>
+
+  
+  
+  
+  <g id="word-GAMES">
+    <use href="#shape-G" fill="url(#grad-G)" stroke="#070E24" stroke-width="7.5" stroke-linejoin="round" />
+    <use href="#shape-GA" fill="url(#grad-GA)" stroke="#070E24" stroke-width="7.5" stroke-linejoin="round" />
+    <use href="#shape-GM" fill="url(#grad-GM)" stroke="#070E24" stroke-width="7.5" stroke-linejoin="round" />
+    <use href="#shape-GE" fill="url(#grad-GE)" stroke="#070E24" stroke-width="7.5" stroke-linejoin="round" />
+    <use href="#shape-GS" fill="url(#grad-GS)" stroke="#070E24" stroke-width="7.5" stroke-linejoin="round" />
+
+    
+    <path d="M 437 472 Q 439 482 448 484 Q 439 486 437 496 Q 435 486 426 484 Q 435 482 437 472 Z" fill="#FFE600" />
+  </g>
+
+  
+  
+  
+  <g id="controller-detailed" transform="translate(656, 148) rotate(16)">
+    
+    <path d="M 8 -45 C 18 -92, 68 -86, 102 -118" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+
+    
+    <path d="M -78 -44 Q -54 -56 -30 -44" fill="none" stroke="#FF4081" stroke-width="8" stroke-linecap="round" />
+    <path d="M 30 -44 Q 54 -56 78 -44" fill="none" stroke="#00E5FF" stroke-width="8" stroke-linecap="round" />
+
+    
+    <use href="#shape-gamepad" fill="url(#grad-pad)" stroke="#070E24" stroke-width="7.5" stroke-linejoin="round" />
+
+    
+    <path d="M -76 -28 C -66 -42, -34 -42, -20 -35 L 20 -35 C 34 -42, 66 -42, 76 -28" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.65" />
+
+    
+    <g transform="translate(-54, -7)">
+      <path d="M -8 -22 H 8 V -8 H 22 V 8 H 8 V 22 H -8 V 8 H -22 V -8 H -8 Z" fill="#2979FF" stroke="#070E24" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M -4 -18 H 4 V -14 H -4 Z M -18 -4 H -14 V 4 H -18 Z" fill="#82B1FF" />
+    </g>
+
+    
+    <rect x="-17" y="-2" width="13" height="6" rx="3" transform="rotate(-24 -17 -2)" fill="#070E24" />
+    <rect x="4" y="-2" width="13" height="6" rx="3" transform="rotate(-24 4 -2)" fill="#070E24" />
+
+    
+    <circle cx="54" cy="-6" r="31" fill="#00E5FF" stroke="#070E24" stroke-width="5" />
+
+    
+    <circle cx="54" cy="-21" r="7" fill="#FFEA00" stroke="#070E24" stroke-width="3.5" />
+    <circle cx="69" cy="-6" r="7" fill="#FF1744" stroke="#070E24" stroke-width="3.5" />
+    <circle cx="54" cy="9" r="7" fill="#00E676" stroke="#070E24" stroke-width="3.5" />
+    <circle cx="39" cy="-6" r="7" fill="#D500F9" stroke="#070E24" stroke-width="3.5" />
+  </g>
+
+  
+  
+  
+  <g id="star-detailed" transform="translate(946, 272) rotate(14)">
+    <use href="#shape-star" fill="url(#grad-star)" stroke="#070E24" stroke-width="6.5" stroke-linejoin="round" />
+    
+    <path d="M -12 -18 L 0 -46 L 11 -20" fill="none" stroke="#FFF9C4" stroke-width="3.5" stroke-linecap="round" opacity="0.8" />
+
+    
+    <ellipse cx="-11" cy="-2" rx="4.5" ry="5.5" fill="#070E24" />
+    <circle cx="-12.5" cy="-4" r="1.8" fill="#FFFFFF" />
+    <ellipse cx="11" cy="-2" rx="4.5" ry="5.5" fill="#070E24" />
+    <circle cx="9.5" cy="-4" r="1.8" fill="#FFFFFF" />
+
+    
+    <ellipse cx="-18" cy="6" rx="4.5" ry="2.5" fill="#FF5252" opacity="0.65" />
+    <ellipse cx="18" cy="6" rx="4.5" ry="2.5" fill="#FF5252" opacity="0.65" />
+
+    
+    <path d="M -6.5 6 Q 0 15 6.5 6 Z" fill="#D50000" stroke="#070E24" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
+</svg>
