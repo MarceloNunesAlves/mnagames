@@ -259,6 +259,7 @@ section[id] { scroll-margin-top: 28px; }
 .studio-title { display: flex; align-items: center; gap: 18px; }
 .studio-title .display { font-size: clamp(2.55rem, 5vw, 4.25rem); }
 .studio-copy { color: var(--muted); }
+.studio-copy p + p { margin-top: 10px; }
 .studio-copy strong { color: var(--text); }
 .icon-tile {
   height: 46px;
@@ -294,9 +295,7 @@ section[id] { scroll-margin-top: 28px; }
 .info-card p { margin-block: 9px 10px; color: var(--muted); }
 .info-card .icon-tile { color: var(--cyan); border-color: #598fa345; background: #448da628; }
 .info-card:last-child .icon-tile { color: var(--lime); border-color: #8ba35945; background: #8ca64422; }
-.email-status { display: flex; align-items: center; min-height: 32px; gap: 8px; color: var(--muted); font-size: 0.87rem; }
-.email-status::before { content: ""; width: 7px; height: 7px; border: 1px solid var(--lime); border-radius: 50%; flex: none; }
-[data-contact-email] { overflow-wrap: anywhere; }
+.contact-link { max-width: 100%; overflow-wrap: anywhere; }
 
 .site-footer { border-top: 1px solid var(--border); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 87px; padding-block: 16px; }
@@ -312,7 +311,7 @@ section[id] { scroll-margin-top: 28px; }
 .policy-section p { color: var(--muted); }
 .policy-section p + p { margin-top: 9px; }
 .policy-section p a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
-.policy-section .email-status { margin-top: 8px; }
+.policy-section .contact-link { margin-top: 8px; }
 .policy-back .icon { rotate: 180deg; }
 
 @media (max-width: 1050px) {
