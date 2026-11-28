@@ -362,3 +362,113 @@ section[id] { scroll-margin-top: 28px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0s !important; }
 }
+
+/* Game pages */
+.game-detail { --game-accent: var(--cyan); }
+.game-detail.cockpit-gp { --game-accent: #ff986c; }
+.detail-hero { position: relative; isolation: isolate; overflow: hidden; background: #100e15; }
+.detail-art {
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 auto;
+  width: 78%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 55%;
+}
+.detail-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, #100e15 14%, #100e15f5 30%, #100e15c4 45%, #100e1514 73%),
+    linear-gradient(0deg, #100e1580, transparent 45%);
+}
+.detail-intro { padding-block: 24px clamp(42px, 5vw, 76px); }
+.back-link {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 40px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 630;
+}
+.back-link:hover { color: var(--text); }
+.back-link .icon, [data-previous] .icon { rotate: 180deg; }
+.back-link .icon { width: 16px; height: 16px; }
+.detail-heading { margin-top: clamp(30px, 4.8vw, 70px); max-width: 640px; }
+.detail-heading .eyebrow { color: var(--game-accent); }
+.detail-heading h1 { font-size: clamp(4.4rem, 8.5vw, 8rem); line-height: 0.92; margin-block: 11px 18px; }
+.detail-heading > p:last-of-type { max-width: 44ch; color: #e4dfe7; font-size: 1.05rem; }
+.detail-heading .cta { background: var(--game-accent); }
+.detail-heading .cta:hover { filter: brightness(1.12); }
+.detail-specs { background: var(--surface); border-block: 1px solid var(--border); }
+.detail-specs dl { display: grid; grid-template-columns: repeat(3, 1fr); margin-block: 0; padding-block: 22px; }
+.detail-specs dl > div + div { border-left: 1px solid var(--border); padding-left: clamp(16px, 3.2vw, 44px); }
+.detail-specs dt { color: var(--muted); font: 650 0.7rem/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.detail-specs dd { margin: 4px 0 0; font-size: clamp(0.9rem, 1.5vw, 1.1rem); font-weight: 660; }
+.detail-body { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: clamp(26px, 4.5vw, 68px); padding-block: clamp(38px, 5vw, 72px); }
+.detail-body h2, .game-access h2 { font-size: clamp(2.1rem, 3.4vw, 3.2rem); }
+.gallery-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 20px; }
+.gallery-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.gallery button { color: var(--text); cursor: pointer; background: var(--surface); border: 1px solid var(--border); }
+.gallery button:focus-visible { outline: 2px solid var(--game-accent); outline-offset: 3px; }
+.gallery-controls button { display: grid; place-items: center; padding: 0; width: 36px; height: 36px; border-radius: 50%; }
+.gallery-controls button:hover { color: var(--game-accent); border-color: currentColor; }
+.gallery-controls .icon { width: 16px; height: 16px; }
+.gallery-count { color: var(--muted); font: 650 0.75rem/1 var(--mono); }
+.screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.gallery.interactive .screens { display: block; }
+.screen-image {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #08080a;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+.screen-image img { width: 100%; height: 100%; object-fit: contain; }
+.expand-icon { position: absolute; bottom: 10px; right: 10px; padding: 7px; border-radius: 5px; color: #fff; background: #100e15d9; }
+.screen-image:hover .expand-icon { color: var(--game-accent); }
+.expand-icon .icon { width: 16px; height: 16px; }
+.screen figcaption { margin-top: 8px; color: var(--muted); font-size: 0.89rem; }
+.thumbnails { margin-top: 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 6px; }
+.thumbnails button { padding: 2px; border-radius: 5px; overflow: hidden; }
+.thumbnails img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; opacity: 0.65; border-radius: 2px; }
+.thumbnails button[aria-current], .thumbnails button:hover { border-color: var(--game-accent); }
+.thumbnails button[aria-current] { box-shadow: inset 0 0 0 1px var(--game-accent); }
+.thumbnails button[aria-current] img, .thumbnails button:hover img { opacity: 1; }
+.play-notes { margin-top: 20px; border-top: 1px solid var(--border); }
+.play-notes > div { padding-block: 16px; border-bottom: 1px solid var(--border); }
+.play-notes h3 { font: 800 1.42rem/1.1 var(--heading); }
+.play-notes p, .game-access p { margin-top: 6px; color: var(--muted); font-size: 0.94rem; }
+.game-access { margin-bottom: clamp(36px, 5vw, 72px); border-left: 3px solid var(--game-accent); background: var(--surface); padding: clamp(22px, 3vw, 35px); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.game-access p { max-width: 64ch; }
+.game-access .text-link { flex-shrink: 0; color: var(--game-accent); }
+.sr-only { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
+
+@media (max-width: 850px) {
+  .detail-body { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .detail-art { width: 100%; height: 64%; object-position: center 42%; }
+  .detail-hero::before { background: linear-gradient(0deg, #100e15 29%, #100e15e8 47%, #100e1512 75%), linear-gradient(130deg, #100e1580, transparent 40%); }
+  .detail-intro { padding-block: 12px 32px; }
+  .back-link { color: #fff; text-shadow: 0 1px 4px #000; }
+  .detail-heading { margin-top: clamp(115px, 25vw, 215px); }
+  .detail-heading h1 { font-size: clamp(3.7rem, 13vw, 5.5rem); }
+  .game-access { align-items: flex-start; flex-direction: column; gap: 8px; }
+}
+@media (max-width: 540px) {
+  .detail-specs dl { grid-template-columns: 1fr; gap: 8px; padding-block: 15px; }
+  .detail-specs dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .detail-specs dl > div + div { padding: 0; border: 0; }
+  .detail-specs dd { margin: 0; text-align: right; }
+  .gallery-heading { flex-wrap: wrap; }
+  .gallery-heading h2 { font-size: 1.9rem; }
+  .gallery-controls { gap: 6px; }
+  .thumbnails { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .screens { grid-template-columns: 1fr; }
+}
