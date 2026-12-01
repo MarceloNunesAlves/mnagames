@@ -214,6 +214,9 @@ section[id] { scroll-margin-top: 28px; }
 }
 .game-feature + .game-feature { margin-top: 24px; }
 .game-feature.racing { --game-accent: #ff986c; }
+.game-feature.blade-in-action, .game-detail.blade-in-action { --game-accent: #ffd177; }
+.blade-in-action .platform { background: #251c10ed; border-color: #b996586e; color: var(--game-accent); }
+.blade-in-action .game-image img { object-position: 73% center; }
 .racing .platform { background: #251711ed; border-color: #b86b496e; color: #ffcbaf; }
 .game-image { position: relative; min-height: 390px; background: #0d1422; }
 .game-image::after {
