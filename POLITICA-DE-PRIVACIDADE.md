@@ -18,6 +18,14 @@ A partir da versão 0.1.1, o Fence Class consulta a Meta ao iniciar para saber a
 
 A MNAGames usa a resposta apenas durante a sessão e não armazena o ID da conta nem a faixa etária. Aulas, treinamento e combate funcionam offline.
 
+## RacketSphere no Meta Quest
+
+O RacketSphere é um jogo individual de tênis em realidade virtual. A posição do headset e dos controles é usada no dispositivo para mover a raquete durante a partida. A MNAGames não recebe nem armazena esses movimentos.
+
+Ao iniciar, o jogo consulta a Meta para saber a faixa etária da conta e decidir se deve mostrar um lembrete sobre o espaço de jogo. Crianças e jogadores cuja faixa etária está indisponível recebem o lembrete. A resposta só é usada durante a sessão. A MNAGames não guarda o identificador da conta nem a faixa etária. As partidas funcionam offline.
+
+O jogo não tem anúncios, chat, compras dentro do aplicativo ou ferramentas de análise de audiência. A compra na loja é gerenciada pela Meta. Para solicitar informações ou a exclusão de dados que tenha fornecido ao suporte, escreva para mna.games.br@gmail.com.
+
 ## Mensagens ao estúdio
 
 Quando você entra em contato, a MNAGames usa o conteúdo da mensagem e os dados que você fornece para responder e acompanhar sua solicitação. O estúdio mantém essas informações pelo tempo necessário para tratar o pedido ou cumprir obrigações legais aplicáveis.
