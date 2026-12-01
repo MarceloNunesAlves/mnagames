@@ -213,6 +213,10 @@ section[id] { scroll-margin-top: 28px; }
   background: var(--surface);
 }
 .game-feature + .game-feature { margin-top: 24px; }
+.game-feature.racketsphere, .game-detail.racketsphere { --game-accent: var(--lime); }
+.racketsphere .game-image { background: #073d36; }
+.racketsphere .game-image img { object-fit: contain; object-position: center; }
+.racketsphere .platform { background: #0a201bed; border-color: #a1c86f70; color: var(--game-accent); }
 .game-feature.racing { --game-accent: #ff986c; }
 .game-feature.blade-in-action, .game-detail.blade-in-action { --game-accent: #ffd177; }
 .blade-in-action .platform { background: #251c10ed; border-color: #b996586e; color: var(--game-accent); }
@@ -469,6 +473,8 @@ section[id] { scroll-margin-top: 28px; }
   .game-access { align-items: flex-start; flex-direction: column; gap: 8px; }
 }
 @media (max-width: 540px) {
+  .racketsphere .detail-heading h1 { font-size: clamp(2.5rem, 14vw, 4.3rem); }
+  .racketsphere .game-copy h3 { font-size: clamp(2.1rem, 11.5vw, 3.1rem); }
   .detail-specs dl { grid-template-columns: 1fr; gap: 8px; padding-block: 15px; }
   .detail-specs dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
   .detail-specs dl > div + div { padding: 0; border: 0; }
