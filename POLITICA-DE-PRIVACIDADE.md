@@ -12,6 +12,14 @@ Alguns jogos podem salvar preferências, como idioma, no dispositivo. Se um jogo
 
 Lojas, plataformas de jogos e serviços externos tratam dados de acordo com suas próprias políticas.
 
+## Blade in Action no Meta Quest
+
+MNA games (MNAGames) desenvolve e publica o Blade in Action. O jogo é individual e funciona offline. Durante a partida, o headset processa a posição e a orientação da sua cabeça e dos controles para mover os sabres, detectar acertos e desvios e calcular a pontuação. Esses dados ficam no dispositivo. O estúdio não recebe, armazena nem compartilha seus movimentos ou resultados.
+
+O jogo salva a preferência de idioma no dispositivo. Você pode apagá-la limpando os dados do aplicativo. O jogo não solicita o identificador nem a faixa etária da sua conta Meta e não usa anúncios ou ferramentas de análise. A Meta processa a compra na loja segundo a política de privacidade da plataforma.
+
+Se você escrever para o suporte do Blade in Action, o estúdio usará seu endereço de e-mail e sua mensagem para responder. Para pedir acesso ou exclusão dessas informações, escreva para [mna.games.br@gmail.com](mailto:mna.games.br@gmail.com).
+
 ## Fence Class no Meta Quest
 
 Ao abrir o Fence Class no Quest, o jogo consulta a faixa etária da conta em uso. A Meta exige as permissões de ID do usuário e de faixa etária para essa consulta. O jogo usa a resposta durante a sessão para mostrar a crianças um lembrete para conferir o espaço de jogo com um adulto. O mesmo lembrete aparece quando a faixa etária está indisponível. A MNAGames não armazena o ID da conta nem a faixa etária.
