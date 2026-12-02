@@ -26,6 +26,8 @@ Ao abrir o Fence Class no Quest, o jogo consulta a faixa etária da conta em uso
 
 Para saber quais dados a MNAGames mantém sobre você ou pedir a exclusão de dados que tenha fornecido ao suporte do Fence Class, escreva para [mna.games.br@gmail.com](mailto:mna.games.br@gmail.com).
 
+[Leia a política de privacidade do Fence Class ou peça a exclusão dos seus dados.](https://marcelonunesalves.github.io/mnagames/privacidade/fence-class/)
+
 ## RacketSphere no Meta Quest
 
 O RacketSphere é um jogo individual de tênis em realidade virtual. A posição do headset e dos controles é usada no dispositivo para mover a raquete durante a partida. A MNAGames não recebe nem armazena esses movimentos.
