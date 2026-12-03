@@ -20,6 +20,12 @@ O jogo salva a preferência de idioma no dispositivo. Você pode apagá-la limpa
 
 Se você escrever para o suporte do Blade in Action, o estúdio usará seu endereço de e-mail e sua mensagem para responder. Para pedir acesso ou exclusão dessas informações, escreva para [mna.games.br@gmail.com](mailto:mna.games.br@gmail.com).
 
+## Cockpit GP no Meta Quest
+
+A MNA games desenvolve e publica o Cockpit GP. O jogo processa os comandos de direção e os movimentos localmente e salva recordes de volta e preferências no headset.
+
+[Leia a política de privacidade do Cockpit GP.](https://www.mnagames.com.br/privacidade/cockpit-gp/)
+
 ## Fence Class no Meta Quest
 
 Ao abrir o Fence Class no Quest, o jogo consulta a faixa etária da conta em uso. A Meta exige as permissões de ID do usuário e de faixa etária para essa consulta. O jogo usa a resposta durante a sessão para mostrar a crianças um lembrete para conferir o espaço de jogo com um adulto. O mesmo lembrete aparece quando a faixa etária está indisponível. A MNAGames não armazena o ID da conta nem a faixa etária.
