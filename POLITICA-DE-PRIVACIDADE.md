@@ -42,6 +42,14 @@ Ao iniciar, o jogo consulta a Meta para saber a faixa etária da conta e decidir
 
 O jogo não tem anúncios, chat, compras dentro do aplicativo ou ferramentas de análise de audiência. A compra na loja é gerenciada pela Meta. Para solicitar informações ou a exclusão de dados que tenha fornecido ao suporte, escreva para mna.games.br@gmail.com.
 
+## Super Maravilhosas VR no Meta Quest
+
+O Super Maravilhosas VR é um jogo gratuito e individual da MNA games. O headset processa localmente os movimentos da cabeça e dos controles para orientar a câmera, apontar e interagir com as missões. O progresso, o idioma e as preferências ficam no headset. Você pode apagá-los limpando os dados do aplicativo nas configurações do dispositivo.
+
+O jogo funciona offline. Não solicita nome, idade, identificador da conta Meta, câmera ou microfone. Não tem anúncios, compras no aplicativo, chat nem ferramentas de análise. A MNA games não recebe nem compartilha dados das partidas, inclusive as de crianças. A Meta trata os dados da própria plataforma conforme sua política de privacidade.
+
+Se você ou um responsável escrever ao suporte, o estúdio usa o endereço de email e a mensagem para responder. Para solicitar acesso ou exclusão dessas informações, escreva para mna.games.br@gmail.com.
+
 ## Mensagens ao estúdio
 
 Quando você entra em contato, a MNAGames usa o conteúdo da mensagem e os dados que você fornece para responder e acompanhar sua solicitação. O estúdio mantém essas informações pelo tempo necessário para tratar o pedido ou cumprir obrigações legais aplicáveis.
