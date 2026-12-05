@@ -217,6 +217,9 @@ section[id] { scroll-margin-top: 28px; }
 .racketsphere .game-image { background: #073d36; }
 .racketsphere .game-image img { object-fit: contain; object-position: center; }
 .racketsphere .platform { background: #0a201bed; border-color: #a1c86f70; color: var(--game-accent); }
+.game-feature.super-maravilhosas-vr, .game-detail.super-maravilhosas-vr { --game-accent: #ffd58c; }
+.super-maravilhosas-vr .platform { background: #261e32ed; border-color: #e7b65c70; color: var(--game-accent); }
+.super-maravilhosas-vr .detail-art { object-position: center 34%; }
 .game-feature.racing { --game-accent: #ff986c; }
 .game-feature.blade-in-action, .game-detail.blade-in-action { --game-accent: #ffd177; }
 .blade-in-action .platform { background: #251c10ed; border-color: #b996586e; color: var(--game-accent); }
@@ -448,6 +451,14 @@ section[id] { scroll-margin-top: 28px; }
 .thumbnails button[aria-current] { box-shadow: inset 0 0 0 1px var(--game-accent); }
 .thumbnails button[aria-current] img, .thumbnails button:hover img { opacity: 1; }
 .car-comparison { margin-top: 14px; color: var(--game-accent); }
+.media-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+.media-links .text-link { color: var(--game-accent); }
+@media (min-width: 761px) {
+  .super-maravilhosas-vr .detail-heading h1 { font-size: clamp(4.2rem, 6.4vw, 6rem); }
+}
+.game-trailer { margin-bottom: clamp(36px, 5vw, 72px); }
+.game-trailer h2 { font-size: clamp(2.1rem, 3.4vw, 3.2rem); }
+.game-trailer video { display: block; width: min(100%, 850px); height: auto; margin-top: 15px; border-radius: 10px; background: #100e15; }
 .play-notes { margin-top: 20px; border-top: 1px solid var(--border); }
 .play-notes > div { padding-block: 16px; border-bottom: 1px solid var(--border); }
 .play-notes h3 { font: 800 1.42rem/1.1 var(--heading); }
@@ -473,6 +484,8 @@ section[id] { scroll-margin-top: 28px; }
   .game-access { align-items: flex-start; flex-direction: column; gap: 8px; }
 }
 @media (max-width: 540px) {
+  .super-maravilhosas-vr .detail-heading h1 { font-size: clamp(2.65rem, 13vw, 4.3rem); }
+  .super-maravilhosas-vr .game-copy h3 { font-size: clamp(2.1rem, 11.5vw, 3.1rem); }
   .racketsphere .detail-heading h1 { font-size: clamp(2.5rem, 14vw, 4.3rem); }
   .racketsphere .game-copy h3 { font-size: clamp(2.1rem, 11.5vw, 3.1rem); }
   .detail-specs dl { grid-template-columns: 1fr; gap: 8px; padding-block: 15px; }

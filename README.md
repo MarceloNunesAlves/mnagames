@@ -1,6 +1,6 @@
 # MNAGames
 
-A MNAGames é um estúdio independente de jogos fundado por Marcelo Nunes Alves. Seu primeiro projeto, **Fence Class**, é um jogo de esgrima em realidade virtual com aulas guiadas, treinamento livre e combate contra um adversário virtual. Em **Cockpit GP**, o jogador pilota monopostos em 15 circuitos fictícios. Em **Blade in Action**, corta alvos e desvia de obstáculos no ritmo da música em quatro eras históricas. Em **RacketSphere**, disputa partidas de tênis em quadra rápida, saibro e grama. Os quatro jogos são compatíveis com Meta Quest 3 e 3S.
+A MNAGames é um estúdio independente de jogos fundado por Marcelo Nunes Alves. Seu primeiro projeto, **Fence Class**, é um jogo de esgrima em realidade virtual com aulas guiadas, treinamento livre e combate contra um adversário virtual. Em **Cockpit GP**, o jogador pilota monopostos em 15 circuitos fictícios. Em **Blade in Action**, corta alvos e desvia de obstáculos no ritmo da música em quatro eras históricas. Em **RacketSphere**, disputa partidas de tênis em quadra rápida, saibro e grama. Esses quatro jogos são compatíveis com Meta Quest 3 e 3S. Em **Super Maravilhosas VR**, quatro heroínas percorrem a cidade em seis histórias para Meta Quest 3.
 
 ## Site do estúdio
 
@@ -8,8 +8,8 @@ A landing page apresenta o estúdio, seus jogos, a Política de Privacidade e o 
 
 | Idioma | Landing page | Política de Privacidade |
 | --- | --- | --- |
-| Português do Brasil | [PT-BR](https://mnagames.novelparsnip64.chatgpt.site/) | [Política de Privacidade](https://mnagames.novelparsnip64.chatgpt.site/privacidade/) |
-| Inglês dos EUA | [EN-US](https://mnagames.novelparsnip64.chatgpt.site/en-us/) | [Privacy Policy](https://mnagames.novelparsnip64.chatgpt.site/en-us/privacy/) |
+| Português do Brasil | [PT-BR](https://www.mnagames.com.br/) | [Política de Privacidade](https://www.mnagames.com.br/privacidade/) |
+| Inglês dos EUA | [EN-US](https://www.mnagames.com.br/en-us/) | [Privacy Policy](https://www.mnagames.com.br/en-us/privacy/) |
 
 ## Publicar no GitHub Pages
 
@@ -30,6 +30,8 @@ python3 -m http.server 8000 --directory landing-page/dist
 Abra [localhost:8000](http://localhost:8000). O site usa HTML, CSS e JavaScript e pode ser servido diretamente da pasta [`landing-page/dist`](landing-page/dist/).
 
 Para localizar os arquivos de cada idioma e editar o conteúdo, consulte o [README da landing page](landing-page/README.md).
+
+As galerias, capas, capturas e trailers dos cinco jogos estão organizados no [índice de mídia da landing page](landing-page/README.md#mídia-dos-jogos).
 
 ## Contato
 
