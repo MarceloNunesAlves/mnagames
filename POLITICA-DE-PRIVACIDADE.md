@@ -28,7 +28,7 @@ A MNA games desenvolve e publica o Cockpit GP. O jogo processa os comandos de di
 
 ## Fence Class no Meta Quest
 
-Ao abrir o Fence Class no Quest, o jogo consulta a faixa etária da conta em uso. A Meta exige as permissões de ID do usuário e de faixa etária para essa consulta. O jogo usa a resposta durante a sessão para mostrar a crianças um lembrete para conferir o espaço de jogo com um adulto. O mesmo lembrete aparece quando a faixa etária está indisponível. A MNAGames não armazena o ID da conta nem a faixa etária.
+Ao abrir o Fence Class no Quest, o jogo consulta a faixa etária da conta em uso. O jogo usa o recurso de faixa etária para essa consulta. Ele não consulta o ID do usuário da Meta. O jogo usa a resposta durante a sessão para mostrar a crianças um lembrete para conferir o espaço de jogo com um adulto. O mesmo lembrete aparece quando a faixa etária está indisponível. A MNAGames não armazena o ID da conta nem a faixa etária.
 
 Para saber quais dados a MNAGames mantém sobre você ou pedir a exclusão de dados que tenha fornecido ao suporte do Fence Class, escreva para [mna.games.br@gmail.com](mailto:mna.games.br@gmail.com).
 
